@@ -1,6 +1,6 @@
 {
   "name": "lesspass-mobile",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "LessPass mobile application",
   "license": "(MPL-2.0 OR GPL-3.0)",
   "author": {
@@ -9,7 +9,7 @@
     "url": "https://guillaumevincent.com"
   },
   "scripts": {
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "test": "jest"
   },
   "dependencies": {
